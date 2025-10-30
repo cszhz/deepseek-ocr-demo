@@ -1,0 +1,24 @@
+=== Detection Debug Log ===
+Task ID: c24d0d00-3dca-4c0c-bd88-133e2a086b0d
+File ID: c2304ade-ddf9-45c9-b40d-132b447ed320
+Filename: bus.jpg
+
+=== RAW MODEL OUTPUT ===
+<|ref|>Car<|/ref|><|det|>[[170, 342, 293, 511]]<|/det|>
+<|ref|>SUV<|/ref|><|det|>[[170, 471, 456, 830]]<|/det|>
+<|ref|>Bus<|/ref|><|det|>[[510, 70, 970, 735]]<|/det|>
+<|ref|>Helmet<|/ref|><|det|>[[85, 450, 150, 550]]<|/det|>
+<|ref|>Person<|/ref|><|det|>[[45, 450, 170, 820]]<|/det|>
+
+=== END RAW OUTPUT ===
+=== Coordinate Transformation ===
+Original Image: 1024x612
+Model Coordinate System: 1024x1024 (fixed)
+Scale Factors: scale_x=1.0000, scale_y=0.5977
+
+Parsed Bounding Boxes:
+  Car: [170, 204, 293, 305]
+  SUV: [170, 281, 456, 496]
+  Bus: [510, 41, 970, 439]
+  Helmet: [85, 268, 150, 328]
+  Person: [45, 268, 170, 490]

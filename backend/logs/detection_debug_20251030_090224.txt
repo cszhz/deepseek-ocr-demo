@@ -1,0 +1,16 @@
+=== Detection Debug Log ===
+Task ID: 22a16df6-513e-4bb0-b9cf-3e66268b8361
+File ID: 7350de89-a61b-49e0-a857-9da9dce0500a
+Filename: car.jpg
+
+=== RAW MODEL OUTPUT ===
+<|ref|>Car<|/ref|><|det|>[[194, 255, 752, 655]]<|/det|>
+
+=== END RAW OUTPUT ===
+=== Coordinate Transformation ===
+Original Image: 928x619
+Model Coordinate System: 1024x1024 (fixed)
+Scale Factors: scale_x=0.9062, scale_y=0.6045
+
+Parsed Bounding Boxes:
+  Car: [175, 154, 681, 395]

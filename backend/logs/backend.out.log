@@ -1,0 +1,1209 @@
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d768b003-250b-4a1a-8cda-5eb518e80adc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d768b003-250b-4a1a-8cda-5eb518e80adc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d768b003-250b-4a1a-8cda-5eb518e80adc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d768b003-250b-4a1a-8cda-5eb518e80adc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d768b003-250b-4a1a-8cda-5eb518e80adc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d768b003-250b-4a1a-8cda-5eb518e80adc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d768b003-250b-4a1a-8cda-5eb518e80adc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d768b003-250b-4a1a-8cda-5eb518e80adc/status HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d768b003-250b-4a1a-8cda-5eb518e80adc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d768b003-250b-4a1a-8cda-5eb518e80adc/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e1659431-2ef4-4067-95d2-7adc740f88b9/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e1659431-2ef4-4067-95d2-7adc740f88b9/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e1659431-2ef4-4067-95d2-7adc740f88b9/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/99b980ad-bde9-4ccc-b241-acb10d0433f2/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/99b980ad-bde9-4ccc-b241-acb10d0433f2/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/99b980ad-bde9-4ccc-b241-acb10d0433f2/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d7f31b9e-0aff-4ae7-9803-39a3dee48f44/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d7f31b9e-0aff-4ae7-9803-39a3dee48f44/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/41829082-11ad-47da-8564-0f96583cf4bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/41829082-11ad-47da-8564-0f96583cf4bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/41829082-11ad-47da-8564-0f96583cf4bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/41829082-11ad-47da-8564-0f96583cf4bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/41829082-11ad-47da-8564-0f96583cf4bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/41829082-11ad-47da-8564-0f96583cf4bc/status HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/41829082-11ad-47da-8564-0f96583cf4bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/41829082-11ad-47da-8564-0f96583cf4bc/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/6059d928-4206-4e6d-a3f4-b2d2a28bce5c/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/6059d928-4206-4e6d-a3f4-b2d2a28bce5c/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/understand HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/6c021027-09fc-4c13-bae9-0d694f7b6b58/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/6c021027-09fc-4c13-bae9-0d694f7b6b58/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/6c021027-09fc-4c13-bae9-0d694f7b6b58/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/6c021027-09fc-4c13-bae9-0d694f7b6b58/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/a00ef1b8-6afa-4db3-ad2e-16301631dbb2/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/a00ef1b8-6afa-4db3-ad2e-16301631dbb2/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/recognize HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+=====================
+BASE:  torch.Size([1, 256, 1280])
+PATCHES:  torch.Size([6, 100, 1280])
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/65d03ca3-1796-45e4-b5ce-b6dd6134c873/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/understand HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8e6fc676-6fa5-40c7-bc3e-9445ad2b42b0/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/f31f50fb-0e16-4043-9dc3-1e8b45ec1a29/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/f31f50fb-0e16-4043-9dc3-1e8b45ec1a29/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/f31f50fb-0e16-4043-9dc3-1e8b45ec1a29/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/recognize HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+=====================
+BASE:  torch.Size([1, 256, 1280])
+PATCHES:  torch.Size([6, 100, 1280])
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/775a5634-22a7-4e6d-b66e-5ff7f9afa834/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/understand HTTP/1.1" 200 OK
+directly resize
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/7476e3ac-2d9b-4722-9065-89b6e7169ad8/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/understand HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/9c6be680-f389-4a48-8efd-f810c5c79665/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/9c6be680-f389-4a48-8efd-f810c5c79665/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/9c6be680-f389-4a48-8efd-f810c5c79665/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/9c6be680-f389-4a48-8efd-f810c5c79665/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/understand HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/8d432db5-c586-4896-b193-636fb2c662bc/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/69bff221-f377-4549-8082-947357c3182c/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/69bff221-f377-4549-8082-947357c3182c/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/17041a48-82ed-49e5-a444-15a66fac104f/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/17041a48-82ed-49e5-a444-15a66fac104f/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44ffef43-07b6-49a7-8d5c-2dfb9dcfc00e/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44ffef43-07b6-49a7-8d5c-2dfb9dcfc00e/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44ffef43-07b6-49a7-8d5c-2dfb9dcfc00e/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44ffef43-07b6-49a7-8d5c-2dfb9dcfc00e/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44ffef43-07b6-49a7-8d5c-2dfb9dcfc00e/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44ffef43-07b6-49a7-8d5c-2dfb9dcfc00e/status HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44ffef43-07b6-49a7-8d5c-2dfb9dcfc00e/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44ffef43-07b6-49a7-8d5c-2dfb9dcfc00e/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/749f5df3-309a-404d-95ea-de96d5c143b3/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/749f5df3-309a-404d-95ea-de96d5c143b3/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/a2fc64c5-97f1-403c-a1ae-5afe6fb55402/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/a2fc64c5-97f1-403c-a1ae-5afe6fb55402/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/a2fc64c5-97f1-403c-a1ae-5afe6fb55402/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/a2fc64c5-97f1-403c-a1ae-5afe6fb55402/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/a2fc64c5-97f1-403c-a1ae-5afe6fb55402/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/a2fc64c5-97f1-403c-a1ae-5afe6fb55402/status HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/a2fc64c5-97f1-403c-a1ae-5afe6fb55402/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/a2fc64c5-97f1-403c-a1ae-5afe6fb55402/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/75d9d9a6-bfe0-462b-89f7-de9c7c810a23/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d75e51a4-ebfe-470a-b2e2-8bda4ffd7358/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d82620be-2ff0-4b32-830a-b7dd266d1ddb/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d82620be-2ff0-4b32-830a-b7dd266d1ddb/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d82620be-2ff0-4b32-830a-b7dd266d1ddb/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d82620be-2ff0-4b32-830a-b7dd266d1ddb/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d82620be-2ff0-4b32-830a-b7dd266d1ddb/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d82620be-2ff0-4b32-830a-b7dd266d1ddb/status HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d82620be-2ff0-4b32-830a-b7dd266d1ddb/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/d82620be-2ff0-4b32-830a-b7dd266d1ddb/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/e2e9c79f-1e09-45e7-bb24-282363208c54/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/22a16df6-513e-4bb0-b9cf-3e66268b8361/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/22a16df6-513e-4bb0-b9cf-3e66268b8361/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/22a16df6-513e-4bb0-b9cf-3e66268b8361/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/22a16df6-513e-4bb0-b9cf-3e66268b8361/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/22a16df6-513e-4bb0-b9cf-3e66268b8361/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/22a16df6-513e-4bb0-b9cf-3e66268b8361/status HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/22a16df6-513e-4bb0-b9cf-3e66268b8361/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/c24d0d00-3dca-4c0c-bd88-133e2a086b0d/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/c24d0d00-3dca-4c0c-bd88-133e2a086b0d/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/c24d0d00-3dca-4c0c-bd88-133e2a086b0d/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/detect HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44f27caf-3f90-4c29-bdda-d27d094c181c/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44f27caf-3f90-4c29-bdda-d27d094c181c/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/detect/44f27caf-3f90-4c29-bdda-d27d094c181c/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/understand HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/c11ab1eb-28d1-40c3-88e5-a5f4ba5c6638/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/understand HTTP/1.1" 200 OK
+directly resize
+=====================
+BASE:  torch.Size([1, 100, 1280])
+NO PATCHES
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/82c3e490-4565-4ee4-a5b8-44390157b4ff/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/82c3e490-4565-4ee4-a5b8-44390157b4ff/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/82c3e490-4565-4ee4-a5b8-44390157b4ff/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/82c3e490-4565-4ee4-a5b8-44390157b4ff/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/understand/82c3e490-4565-4ee4-a5b8-44390157b4ff/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/recognize HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+=====================
+BASE:  torch.Size([1, 256, 1280])
+PATCHES:  torch.Size([6, 100, 1280])
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/643f7246-e662-4b19-816b-44e77b223e91/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/recognize HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/2ca52d1a-7fec-4652-9c68-0867dc368c6b/status HTTP/1.1" 200 OK
+=====================
+BASE:  torch.Size([1, 256, 1280])
+PATCHES:  torch.Size([2, 100, 1280])
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/2ca52d1a-7fec-4652-9c68-0867dc368c6b/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/2ca52d1a-7fec-4652-9c68-0867dc368c6b/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/2ca52d1a-7fec-4652-9c68-0867dc368c6b/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/2ca52d1a-7fec-4652-9c68-0867dc368c6b/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/2ca52d1a-7fec-4652-9c68-0867dc368c6b/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/2ca52d1a-7fec-4652-9c68-0867dc368c6b/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/recognize HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/c3248640-5970-4bd9-8b89-60fbe66709e0/status HTTP/1.1" 200 OK
+=====================
+BASE:  torch.Size([1, 256, 1280])
+PATCHES:  torch.Size([4, 100, 1280])
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/c3248640-5970-4bd9-8b89-60fbe66709e0/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/c3248640-5970-4bd9-8b89-60fbe66709e0/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/upload HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "POST /api/v1/recognize HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/f1281f54-0cb6-4ff1-9f51-c1faccd565f2/status HTTP/1.1" 200 OK
+=====================
+BASE:  torch.Size([1, 256, 1280])
+PATCHES:  torch.Size([4, 100, 1280])
+=====================
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/f1281f54-0cb6-4ff1-9f51-c1faccd565f2/status HTTP/1.1" 200 OK
+INFO:     172.18.0.1:0 - "GET /api/v1/recognize/f1281f54-0cb6-4ff1-9f51-c1faccd565f2/status HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     None:0 - "GET /api/v1/health HTTP/1.1" 200 OK

@@ -1,0 +1,20 @@
+=== Detection Debug Log ===
+Task ID: 44ffef43-07b6-49a7-8d5c-2dfb9dcfc00e
+File ID: 917fbc35-9166-4d88-a169-a5f56ee2dd61
+Filename: dog.jpg
+
+=== RAW MODEL OUTPUT ===
+<|ref|>Bicycle<|/ref|><|det|>[[75, 120, 150, 222], [175, 230, 739, 720]]<|/det|>
+<|ref|>Van<|/ref|><|det|>[[613, 130, 880, 280]]<|/det|>
+<|ref|>Dog<|/ref|><|det|>[[164, 375, 408, 940]]<|/det|>
+
+=== END RAW OUTPUT ===
+=== Coordinate Transformation ===
+Original Image: 768x576
+Aspect Ratio: 1.333
+Calculated Model Dimensions: 1024x768
+Scale Factors: scale_x=0.750, scale_y=0.750
+
+Parsed Bounding Boxes:
+  Van: [459, 97, 660, 210]
+  Dog: [123, 281, 306, 576]
